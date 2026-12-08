@@ -1,38 +1,23 @@
-<h1 align="center">Md. Shaon Khan</h1>
-<h3 align="center">Undergraduate Student | AI, ML Engineer | DL Enthusiast | Competitive Programmer</h3>
 
-<!-- REPLACE THE OLD H4 WITH THIS -->
+<h1 align="center">Md. Shaon Khan</h1>
+
+<h3 align="center">Undergraduate Student | AI & Machine Learning | Deep Learning | Competitive Programmer</h3>
+
 <h4 align="center">
-  3rd Year &nbsp;·&nbsp; B.Sc. in Information Technology &nbsp;·&nbsp; CGPA: 3.81/4.00 (Up to 5th Sem)
+  3rd Year &nbsp;·&nbsp; B.Sc. in Information Technology &nbsp;·&nbsp; CGPA: 3.81/4.00 (Up to 5th Semester)
 </h4>
+
 <h4 align="center">
   Institute of Information Technology (IIT) &nbsp;·&nbsp; Jahangirnagar University
 </h4>
 
-<!-- <p align="center">
-  <a href="https://www.linkedin.com/in/md-shaon-khan-01003433a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Shaon%20Khan-0077B5?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="mailto:shaon.iit52@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shaon.iit52@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://ecg-iit-ju-shaon.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Website-ecg--iit--ju--shaon.xyz-orange?style=flat&logo=google-chrome&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-1182%20Rating-1F8ACB?style=flat&logo=codeforces&logoColor=white"/>
-  </a>
-</p> -->
 <p align="center">
   <a href="https://md-shaon-khan-portfolio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-6E5494?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   &nbsp;
   <a href="https://md-shaon-khan-s-journal.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Personal%20Blog-Visit%20Site-007ACC?style=flat&logo=vercel&logoColor=white" alt="Personal Blog"/>
+    <img src="https://img.shields.io/badge/Personal%20Journal-Visit%20Site-007ACC?style=flat&logo=vercel&logoColor=white" alt="Personal Journal"/>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/md-shaon-khan-01003433a/" target="_blank">
@@ -40,11 +25,11 @@
   </a>
   &nbsp;
   <a href="mailto:shaon.iit52@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shaon.iit52%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;
   <a href="https://ecg-iit-ju-shaon.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Website-ecg--iit--ju--shaon.xyz-orange?style=flat&logo=google-chrome&logoColor=white" alt="Website"/>
+    <img src="https://img.shields.io/badge/ECG%20Platform-Live-orange?style=flat&logo=google-chrome&logoColor=white" alt="Website"/>
   </a>
   &nbsp;
   <a href="https://codeforces.com" target="_blank">
@@ -52,53 +37,164 @@
   </a>
 </p>
 
-
-
-## About Me
- 
-I am a 3rd-year B.Sc. in Information Technology student at the Institute of Information Technology (IIT), Jahangirnagar University (52nd Batch), maintaining a CGPA of 3.81 through my 5th semester. My work sits at the intersection of machine learning, deep learning, and biomedical signal processing — I like building systems that go beyond notebooks and into deployed, end-to-end products.
- 
-My flagship project, **HealthBridge**, is a full-stack clinical intelligence platform combining IoT-based ECG acquisition with a deep learning ensemble for cardiac classification, currently live at ecg-iit-ju-shaon.xyz. I've also built a deep learning ensemble for paddy disease detection trained on ~49,000 images, and I placed as a Top 100 Finalist at the Infinity AI BuildFest 2026 hackathon at BRAC University.
- 
-I'm an active competitive programmer (300+ problems on Codeforces, 100+ on LeetCode) and I'm currently deepening my ML/AI foundations through Phitron's AI/ML Engineering course. I'm looking for opportunities — particularly internships — where I can apply and grow these skills in a real engineering team.
- 
-- Institute of Information Technology (IIT), Jahangirnagar University, Savar, Dhaka, Bangladesh
-- LinkedIn: [md-shaon-khan](https://www.linkedin.com/in/md-shaon-khan-01003433a/)
 ---
 
-### Competitive Programming
+## About Me
+
+I am a 3rd-year undergraduate student pursuing a B.Sc. in Information Technology at the Institute of Information Technology (IIT), Jahangirnagar University (52nd Batch).
+
+My primary interests are in Artificial Intelligence, Machine Learning and Deep Learning. I enjoy understanding how models work, experimenting with different architectures, working with real-world datasets and developing practical applications.
+
+My current work and learning cover Natural Language Processing (NLP), Computer Vision, Image Processing and Biomedical Signal Processing, with a particular interest in applying AI to healthcare and agriculture.
+
+Apart from AI/ML, I work with backend development, databases, IoT systems and competitive programming. I also enjoy exploring research papers and implementing ideas from them.
+
+I am currently strengthening my theoretical foundations and practical engineering skills while working on research-oriented projects.
+
+- **Institution:** Institute of Information Technology (IIT), Jahangirnagar University
+- **Location:** Savar, Dhaka, Bangladesh
+- **LinkedIn:** [Md. Shaon Khan](https://www.linkedin.com/in/md-shaon-khan-01003433a/)
+- **Portfolio:** [Personal Website](https://md-shaon-khan-portfolio.vercel.app)
+
+---
+
+
+## Recognition
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IEEE%20CS%20BDC%20Symposium%202026-7th%20Position-8B7355?style=for-the-badge" alt="IEEE CS BDC Symposium 2026"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-Top%20100%20Finalist-6E5494?style=for-the-badge" alt="Prompt Engineering Top 100 Finalist"/>
+</p>
+
+<p align="center">
+  <b>7th Position — IEEE CS BDC Symposium 2026</b>
+  <br/>
+  <b>Top 100 Finalist — Prompt Engineering</b>
+</p>
+
+---
+
+## Competitive Programming
 
 <p align="center">
   <img src="https://img.shields.io/badge/Codeforces-300%2B%20Problems%20Solved-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
   &nbsp;
   <img src="https://img.shields.io/badge/LeetCode-100%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Rating-1182-brightgreen?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Peak%20Rating-1182-brightgreen?style=for-the-badge"/>
 </p>
+
+I regularly practice problem-solving to improve my understanding of algorithms, data structures, mathematical reasoning and programming techniques.
 
 ---
 
 ## Featured Projects
- 
-| Project | Description | Tech Stack |
-|---|---|---|
-| [**HealthBridge**](https://github.com/Md-Shaon-Khan/HealthBridge-with-ECG-Check-Up) | Full-stack clinical intelligence platform with IoT-based ECG acquisition (Arduino UNO + AD8232 at 360 Hz), a deep learning ensemble (ResNet1D, InceptionTime, DenseNet121) for 8-class cardiac classification, disease prediction, a patient-doctor dashboard, and an integrated medical chatbot. Deployed at ecg-iit-ju-shaon.xyz | `Python` `TensorFlow` `FastAPI` `Arduino` `IoT` |
-| [**Farmer's Friend (কৃষক বন্ধু)**](https://github.com/Md-Shaon-Khan/Farmer-s-Friend) | Paddy disease classifier using a deep learning ensemble (EfficientNetB0, ResNet50, DenseNet121) trained on ~49,000 images from 6 datasets, detecting 5 rice leaf conditions with ~97% validation accuracy, plus a binary gatekeeper model to reject non-paddy inputs | `Python` `TensorFlow` `FastAPI` `Computer Vision` |
-| [**UniFix**](https://github.com/Md-Shaon-Khan/UniFix) | Full-stack university complaint management system with real-time status tracking via Socket.io, role-based dashboards, and logic-based issue categorization | `Java` `Node.js` `MySQL(PHPMyAdmin)` `JDBC` |
-| [**IIT Academic Website with Backend**](https://github.com/Md-Shaon-Khan/IIT-Academic-Website-with-Backend) | Batch-wise academic portal for IIT, Jahangirnagar University, allowing admins to upload technical projects with GitHub links, supervisors, and other metadata | `FastAPI` `MySQL` `HTML/CSS/JS` |
-| [**LockGuard**](https://github.com/Md-Shaon-Khan/LockGuard-Dual-Factor-Smart-Door-Security-with-Alerts) | Dual-factor smart door security system with real-time alerting | `C++` `Android` |
-| [**Student Attendance System**](https://github.com/Md-Shaon-Khan/Student_Attendance_System) | Digital attendance management platform with database-backed eligibility tracking for exams | `Java` `MySQL` |
- 
+
+Most of my recent development work is focused on applying AI and Deep Learning to practical problems. Two projects that represent this direction are HealthBridge and Farmer's Friend.
+
+### 01. HealthBridge | AI-Powered ECG Analysis Platform
+
+<a href="https://ecg-iit-ju-shaon.xyz" target="_blank">
+  <img src="https://img.shields.io/badge/Live%20Platform-Visit%20Website-2E8B57?style=flat&logo=google-chrome&logoColor=white"/>
+</a>
+<a href="https://github.com/Md-Shaon-Khan/HealthBridge-with-ECG-Check-Up" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=flat&logo=github&logoColor=white"/>
+</a>
+
+An end-to-end healthcare platform that combines IoT-based ECG signal acquisition, digital signal processing and deep learning for cardiac analysis.
+
+**Core Implementation**
+
+- Developed an ECG acquisition system using Arduino UNO and AD8232.
+- Implemented ECG sampling at 360 Hz and CSV-based signal storage using a MicroSD module.
+- Built a preprocessing pipeline with Butterworth bandpass filtering, 50 Hz notch filtering and signal normalization.
+- Worked with ResNet1D, InceptionTime and DenseNet121-based deep learning architectures for cardiac classification.
+- Integrated datasets including MIT-BIH, PTB-XL and CPSC 2018.
+- Developed a FastAPI backend for ECG prediction, report management and patient-doctor interaction.
+- Integrated a medical chatbot using LLaMA 3.3 70B through the Groq API.
+- Developed patient and doctor dashboards with historical reports and ECG visualization.
+
+**Tech Stack**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Signal%20Processing-555555?style=flat"/>
+</p>
+
+---
+
+### 02. Farmer's Friend (কৃষক বন্ধু) | Paddy Disease Detection
+
+<a href="https://github.com/Md-Shaon-Khan/Farmer-s-Friend" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=flat&logo=github&logoColor=white"/>
+</a>
+
+An agricultural AI project focused on identifying paddy leaf diseases through computer vision and deep learning. The system is designed to analyze leaf images, identify disease-related patterns and provide useful information to farmers.
+
+**Core Implementation**
+
+- Worked with a large collection of agricultural image datasets, including approximately 49,000 images in the earlier training pipeline.
+- Developed a gatekeeper-based image classification pipeline to distinguish paddy leaf images from unrelated inputs.
+- Experimented with CNN architectures including MobileNetV3, ConvNeXt, EfficientNet and ResNet.
+- Implemented a multi-model classification approach for paddy leaf condition detection.
+- Integrated Grad-CAM for visualizing important regions responsible for model predictions.
+- Explored image processing, feature extraction and visual similarity search using deep feature embeddings.
+- Developed a FastAPI backend for model inference and image processing.
+- Worked on a feedback-driven approach for improving the system through collected predictions and user feedback.
+
+**Tech Stack**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Computer%20Vision-444444?style=flat"/>
+  <img src="https://img.shields.io/badge/Image%20Processing-555555?style=flat"/>
+</p>
+
+---
+
+### 03. Other Projects
+
+| Project | Description | Technologies |
+|:---|:---|:---|
+| [UniFix](https://github.com/Md-Shaon-Khan/UniFix) | University complaint management system with role-based access and real-time status tracking. | Java, Node.js, MySQL, Socket.io |
+| [IIT Academic Website](https://github.com/Md-Shaon-Khan/IIT-Academic-Website-with-Backend) | Academic portal for managing student projects, supervisors and batch-wise resources. | FastAPI, MySQL, HTML, CSS, JavaScript |
+| [LockGuard](https://github.com/Md-Shaon-Khan/LockGuard-Dual-Factor-Smart-Door-Security-with-Alerts) | Dual-factor smart door security system with alert functionality. | C++, Digital Logic |
+| [Student Attendance System](https://github.com/Md-Shaon-Khan/Student_Attendance_System) | Database-backed student attendance and examination eligibility management system. | Java, MySQL |
+
 ---
 
 ## Areas of Work
- 
-- **Machine Learning & Deep Learning:** classification, ensembling, EDA, feature engineering, model evaluation
-- **Biomedical AI & Signal Processing:** ECG signal cleaning and classification pipelines
-- **Full-Stack Development:** FastAPI, Node.js, Django, MySQL/PostgreSQL
-- **IoT:** Arduino and ESP8266-based sensor data acquisition
-- **Competitive Programming:** Codeforces and LeetCode
+
+These are the areas I have been exploring through projects, experiments, coursework and research.
+
+| Area | Focus |
+|:---|:---|
+| **Artificial Intelligence & Machine Learning** | Classification, regression, ensemble learning, model evaluation and feature engineering |
+| **Deep Learning** | ANN, CNN, RNN, LSTM, GRU, Transformers and modern architectures |
+| **Natural Language Processing (NLP)** | Text processing, language models, embeddings and retrieval-based systems |
+| **Computer Vision** | Image classification, feature extraction, visual recognition and model interpretation |
+| **Image Processing** | Image enhancement, filtering, segmentation and preprocessing |
+| **Healthcare AI** | ECG analysis, biomedical data and medical prediction systems |
+| **Agricultural AI** | Paddy leaf disease detection, agricultural datasets and crop-related computer vision |
+| **Biomedical Signal Processing** | ECG acquisition, filtering, normalization and time-series analysis |
+| **IoT & Embedded Systems** | Arduino, ESP8266, sensors and real-time data acquisition |
+| **Full-Stack Development** | FastAPI, Django, Node.js, React and database integration |
+| **Research & Experimentation** | Research paper analysis, model implementation, experimentation and evaluation |
+| **Competitive Programming** | Data Structures, Algorithms and problem-solving |
+
 ---
+
+
+## Technical Skills
 
 ### Languages
 
@@ -133,20 +229,19 @@ I'm an active competitive programmer (300+ problems on Codeforces, 100+ on LeetC
 
 ### LLM / GenAI
 
-<table> 
-  <tr> 
+<table>
+  <tr>
     <td align="center">
       <img src="https://cdn.simpleicons.org/langchain/1C3C3C" width="40" height="40"/><br/>LangChain
-    </td> 
+    </td>
     <td align="center">
       <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" height="40"/><br/>Hugging Face
-    </td> 
-<td align="center">
-  <img src="https://ui-avatars.com/api/?name=RAG&length=3&background=1d4ed8&color=fff&rounded=true&bold=true&size=80" width="40" height="40"/><br/>RAG
-</td>
-  </tr> 
+    </td>
+    <td align="center">
+      <img src="https://ui-avatars.com/api/?name=RAG&length=3&background=1d4ed8&color=fff&rounded=true&bold=true&size=80" width="40" height="40"/><br/>RAG
+    </td>
+  </tr>
 </table>
-
 
 ### Tools & Environments
 
@@ -168,73 +263,56 @@ I'm an active competitive programmer (300+ problems on Codeforces, 100+ on LeetC
 ---
 
 ## Learning & Practice Repositories
- 
+
+I use these repositories to keep track of my learning, experiments, implementations and coursework.
+
 | Repository | Focus |
-|---|---|
-| [Phitron-AL-ML-Learning](https://github.com/Md-Shaon-Khan/Phitron-AL-ML-Learning) | Phitron AI/ML course: Python, NumPy, Pandas, Matplotlib, Seaborn, and core ML algorithms |
-| [Machine-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning) | Foundational ML resources, code examples, and notebooks |
-| [Machine-Learning-Deep-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning-Deep-Learning) | Combined ML/DL practice and notes |
-| [Deep-Learning-Projects](https://github.com/Md-Shaon-Khan/Deep-Learning-Projects) | Basic to intermediate deep learning projects |
-| [Data-Structures-Algorithm-and-Analysis](https://github.com/Md-Shaon-Khan/Data-Structures-Algorithm-and-Analysis) | DSA coursework and problem-solving |
-| [CodeForces_Problem](https://github.com/Md-Shaon-Khan/CodeForces_Problem) / [LeetCode](https://github.com/Md-Shaon-Khan/LeetCode) | Competitive programming solutions |
-| [NumPy-Library](https://github.com/Md-Shaon-Khan/NumPy-Library) / [Pandas-Library](https://github.com/Md-Shaon-Khan/Pandas-Library) / [Matplotlib-Library](https://github.com/Md-Shaon-Khan/Matplotlib-Library) / [SciPy-Library](https://github.com/Md-Shaon-Khan/SciPy-Library) | Individual library deep-dives |
-| [Database-Management-System-MySQL](https://github.com/Md-Shaon-Khan/Database-Management-System-MySQL-) | Database coursework |
-| [Digital-Logic-Design](https://github.com/Md-Shaon-Khan/Digital-Logic-Design) | Digital logic coursework |
-| [Numerical-Analysis](https://github.com/Md-Shaon-Khan/Numerical-Analysis) / [Statistics](https://github.com/Md-Shaon-Khan/Statistics) | Applied mathematics for ML |
- 
+|:---|:---|
+| [Phitron-AL-ML-Learning](https://github.com/Md-Shaon-Khan/Phitron-AL-ML-Learning) | AI/ML learning, Python, NumPy, Pandas and core ML algorithms |
+| [Machine-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning) | Foundational machine learning concepts and implementations |
+| [Machine-Learning-Deep-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning-Deep-Learning) | Machine learning and deep learning practice |
+| [Deep-Learning-Projects](https://github.com/Md-Shaon-Khan/Deep-Learning-Projects) | Deep learning experiments and projects |
+| [Data-Structures-Algorithm-and-Analysis](https://github.com/Md-Shaon-Khan/Data-Structures-Algorithm-and-Analysis) | Data structures and algorithms |
+| [CodeForces_Problem](https://github.com/Md-Shaon-Khan/CodeForces_Problem) | Codeforces problem solutions |
+| [LeetCode](https://github.com/Md-Shaon-Khan/LeetCode) | LeetCode problem solutions |
+| [NumPy-Library](https://github.com/Md-Shaon-Khan/NumPy-Library) | NumPy implementations and practice |
+| [Pandas-Library](https://github.com/Md-Shaon-Khan/Pandas-Library) | Data manipulation and analysis |
+| [Matplotlib-Library](https://github.com/Md-Shaon-Khan/Matplotlib-Library) | Data visualization |
+| [SciPy-Library](https://github.com/Md-Shaon-Khan/SciPy-Library) | Scientific computing |
+| [Database-Management-System-MySQL](https://github.com/Md-Shaon-Khan/Database-Management-System-MySQL-) | Database management and SQL |
+| [Numerical-Analysis](https://github.com/Md-Shaon-Khan/Numerical-Analysis) | Numerical methods |
+| [Statistics](https://github.com/Md-Shaon-Khan/Statistics) | Statistical concepts and applications |
+
 ---
 
-### GitHub Statistics
+## Learning Goals
+
+- Advanced Artificial Intelligence and Emerging Technologies
+- Applied AI Research and Innovation
+- Scalable Software Engineering and MLOps
+
+---
+
+## Contact
 
 <p align="center">
-  <img src="https://portfolio-kq2b.vercel.app/api?username=Md-Shaon-Khan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+  <a href="https://www.facebook.com/sa.ona.khana.803112" target="_blank">
+    <img src="https://img.icons8.com/fluency/48/facebook-new.png" width="35" alt="Facebook"/>
+  </a>
   &nbsp;&nbsp;
-  <img src="https://portfolio-kq2b.vercel.app/api/top-langs/?username=Md-Shaon-Khan&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <a href="https://www.linkedin.com/in/md-shaon-khan-01003433a/" target="_blank">
+    <img src="https://img.icons8.com/fluency/48/linkedin.png" width="35" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:shaon.iit52@gmail.com">
+    <img src="https://img.icons8.com/fluency/48/email.png" width="35" alt="Email"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://md-shaon-khan-portfolio.vercel.app" target="_blank">
+    <img src="https://img.icons8.com/fluency/48/domain.png" width="35" alt="Portfolio"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Md-Shaon-Khan&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <sub>Learning, building, experimenting and improving — one project at a time.</sub>
 </p>
-
----
-
-### Learning Goals
-
-- Master advanced Data Structures and Algorithms for competitive programming
-- Build production-grade ML and DL systems with real-world biomedical data
-- Explore Transformer-based architectures for ECG and time-series classification
-- Contribute to open-source AI and signal processing projects
-- Publish research in biomedical AI — JaundiceScan (upcoming project)
-
----
-
-### Contact
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://www.facebook.com/sa.ona.khana.803112" target="_blank">
-        <img src="https://img.icons8.com/fluency/48/facebook-new.png" width="40" height="40"/><br/>
-        Facebook
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/md-shaon-khan-01003433a/" target="_blank">
-        <img src="https://img.icons8.com/fluency/48/linkedin.png" width="40" height="40"/><br/>
-        LinkedIn
-      </a>
-    </td>
-    <td align="center">
-      <a href="mailto:shaon.iit52@gmail.com">
-        <img src="https://img.icons8.com/fluency/48/000000/email.png" width="40" height="40"/><br/>
-        Email
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://ecg-iit-ju-shaon.xyz" target="_blank">
-        <img src="https://img.icons8.com/fluency/48/domain.png" width="40" height="40"/><br/>
-        Website
-      </a>
-    </td>
-  </tr>
-</table>
