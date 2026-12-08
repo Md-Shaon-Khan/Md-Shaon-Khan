@@ -28,13 +28,6 @@
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   &nbsp;
-  <a href="https://ecg-iit-ju-shaon.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/ECG%20Platform-Live-orange?style=flat&logo=google-chrome&logoColor=white" alt="Website"/>
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-1182%20Rating-1F8ACB?style=flat&logo=codeforces&logoColor=white" alt="Codeforces"/>
-  </a>
 </p>
 
 ---
