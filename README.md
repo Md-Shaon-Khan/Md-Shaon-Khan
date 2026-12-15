@@ -51,20 +51,10 @@ I am currently strengthening my theoretical foundations and practical engineerin
 
 ---
 
-
 ## Recognition
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IEEE%20CS%20BDC%20Symposium%202026-7th%20Position-8B7355?style=for-the-badge" alt="IEEE CS BDC Symposium 2026"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-Top%20100%20Finalist-6E5494?style=for-the-badge" alt="Prompt Engineering Top 100 Finalist"/>
-</p>
-
-<p align="center">
-  <b>7th Position — IEEE CS BDC Symposium 2026</b>
-  <br/>
-  <b>Top 100 Finalist — Prompt Engineering</b>
-</p>
+- **7th Position** — IEEE Computer Society Bangladesh Chapter (IEEE CS BDC) Symposium 2026 *(Paper: "A Gatekeeper-Based CNN Ensemble for Paddy Leaf Disease Detection with a Planned Feedback-Driven MLOps Pipeline")*
+- **Top 100 Finalist** — Prompt Engineering (Infinity AI BuildFest 2026)
 
 ---
 
