@@ -24,6 +24,10 @@
     <img src="https://img.shields.io/badge/LinkedIn-Shaon%20Khan-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
+  <a href="https://www.youtube.com/@ShaonKhan-hc9pp" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+&nbsp;
   <a href="mailto:shaon.iit52@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
   </a>
@@ -294,6 +298,11 @@ I use these repositories to keep track of my learning, experiments, implementati
   <a href="https://md-shaon-khan-portfolio.vercel.app" target="_blank">
     <img src="https://img.icons8.com/fluency/48/domain.png" width="35" alt="Portfolio"/>
   </a>
+  &nbsp;&nbsp;
+  <a href="https://www.youtube.com/@ShaonKhan-hc9pp" target="_blank">
+  <img src="https://img.icons8.com/fluency/48/youtube-play.png" width="35" alt="YouTube"/>
+</a>
+&nbsp;&nbsp;
 </p>
 
 <p align="center">
