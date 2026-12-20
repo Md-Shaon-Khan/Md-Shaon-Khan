@@ -68,7 +68,7 @@ I am currently strengthening my theoretical foundations and practical engineerin
 
 **Research Assistant** — Farmer's Friend Research Project
 
-**Supervisor:** [Prof. Dr. Risala Tasin Khan](https://www.juniv.edu/), Director and Faculty Member, Institute of Information Technology (IIT), Jahangirnagar University.
+**Supervisor:** [Prof. Dr. Risala Tasin Khan]([https://www.juniv.edu/](https://juniv.edu/teachers/risala)), Director and Faculty Member, Institute of Information Technology (IIT), Jahangirnagar University.
 
 <p align="justify">
 Working on agricultural AI research, focusing on deep learning-based paddy leaf disease detection, model reliability and the application of MLOps for improving machine learning systems in real-world agricultural environments.
