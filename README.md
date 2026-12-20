@@ -1,4 +1,3 @@
-
 <h1 align="center">Md. Shaon Khan</h1>
 
 <h3 align="center">Undergraduate Student | AI & Machine Learning | Deep Learning | Competitive Programmer</h3>
@@ -25,9 +24,9 @@
   </a>
   &nbsp;
   <a href="https://www.youtube.com/@ShaonKhan-hc9pp" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-&nbsp;
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+  &nbsp;
   <a href="mailto:shaon.iit52@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
   </a>
@@ -38,15 +37,25 @@
 
 ## About Me
 
+<p align="justify">
 I am a 3rd-year undergraduate student pursuing a B.Sc. in Information Technology at the Institute of Information Technology (IIT), Jahangirnagar University (52nd Batch).
+</p>
 
+<p align="justify">
 My primary interests are in Artificial Intelligence, Machine Learning and Deep Learning. I enjoy understanding how models work, experimenting with different architectures, working with real-world datasets and developing practical applications.
+</p>
 
+<p align="justify">
 My current work and learning cover Natural Language Processing (NLP), Computer Vision, Image Processing and Biomedical Signal Processing, with a particular interest in applying AI to healthcare and agriculture.
+</p>
 
+<p align="justify">
 Apart from AI/ML, I work with backend development, databases, IoT systems and competitive programming. I also enjoy exploring research papers and implementing ideas from them.
+</p>
 
+<p align="justify">
 I am currently strengthening my theoretical foundations and practical engineering skills while working on research-oriented projects.
+</p>
 
 - **Institution:** Institute of Information Technology (IIT), Jahangirnagar University
 - **Location:** Savar, Dhaka, Bangladesh
@@ -55,10 +64,31 @@ I am currently strengthening my theoretical foundations and practical engineerin
 
 ---
 
+## Research Experience
+
+**Research Assistant** — Farmer's Friend Research Project
+
+**Supervisor:** [Prof. Dr. Risala Tasin Khan](https://www.juniv.edu/), Director and Faculty Member, Institute of Information Technology (IIT), Jahangirnagar University.
+
+<p align="justify">
+Working on agricultural AI research, focusing on deep learning-based paddy leaf disease detection, model reliability and the application of MLOps for improving machine learning systems in real-world agricultural environments.
+</p>
+
+---
+
 ## Recognition
 
-- **7th Position** — IEEE Computer Society Bangladesh Chapter (IEEE CS BDC) Symposium 2026 *(Paper: "A Gatekeeper-Based CNN Ensemble for Paddy Leaf Disease Detection with a Planned Feedback-Driven MLOps Pipeline")*
-- **Top 100 Finalist** — Prompt Engineering (Infinity AI BuildFest 2026)
+- **7th Position** — IEEE Computer Society Bangladesh Chapter (IEEE CS BDC) Symposium 2026.
+
+  **Extended Abstract:** *"A Gatekeeper-Based CNN Ensemble for Paddy Leaf Disease Detection with a Planned Feedback-Driven MLOps Pipeline."*
+
+  <p align="justify">
+  Presented research on improving the reliability of deep learning-based paddy leaf disease detection in real-world agricultural settings. The work explores input validation, ensemble-based disease classification, visual model interpretation and feedback-driven model improvement through MLOps. The research addresses challenges associated with unfamiliar inputs and differences between training datasets and real-world images.
+  </p>
+
+- **Finalist** — Prompt Engineering, Infinity AI BuildFest 2026, organized by CloudCamp Bangladesh.
+
+- **Finalist** — Infinity AI BuildFest 2026, organized by CloudCamp Bangladesh.
 
 ---
 
@@ -72,15 +102,54 @@ I am currently strengthening my theoretical foundations and practical engineerin
   <img src="https://img.shields.io/badge/Peak%20Rating-1182-brightgreen?style=for-the-badge"/>
 </p>
 
+<p align="justify">
 I regularly practice problem-solving to improve my understanding of algorithms, data structures, mathematical reasoning and programming techniques.
+</p>
 
 ---
 
 ## Featured Projects
 
-Most of my recent development work is focused on applying AI and Deep Learning to practical problems. Two projects that represent this direction are HealthBridge and Farmer's Friend.
+<p align="justify">
+Most of my recent development work is focused on applying AI and Deep Learning to practical problems. Two projects that represent this direction are Farmer's Friend and HealthBridge.
+</p>
 
-### 01. HealthBridge | AI-Powered ECG Analysis Platform
+### 01. Farmer's Friend (কৃষক বন্ধু) | Paddy Disease Detection
+
+<a href="https://github.com/Md-Shaon-Khan/Farmer-s-Friend" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=flat&logo=github&logoColor=white"/>
+</a>
+
+<p align="justify">
+An agricultural AI research project focused on improving the reliability of paddy leaf disease detection using computer vision and deep learning. The system is designed to analyze leaf images, identify disease-related patterns and provide visual insights to support agricultural decision-making.
+</p>
+
+**Research Focus & Implementation**
+
+- Worked with a large collection of agricultural image datasets, including approximately 75,000 images in the dataset audit.
+- Explored image validation and input screening to improve the reliability of agricultural image classification.
+- Experimented with CNN architectures including MobileNetV3, ConvNeXt, EfficientNet and ResNet.
+- Developed an ensemble-based deep learning approach for paddy leaf condition detection.
+- Integrated Grad-CAM for visual interpretation of model predictions.
+- Explored image processing, feature extraction and visual similarity search.
+- Developed a FastAPI backend for model inference and image processing.
+- Researched feedback-driven model improvement and MLOps concepts for handling new real-world data.
+- Presented the research at the IEEE Computer Society Bangladesh Chapter Symposium 2026, achieving **7th Position**.
+
+**Tech Stack**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Computer%20Vision-444444?style=flat"/>
+  <img src="https://img.shields.io/badge/Image%20Processing-555555?style=flat"/>
+</p>
+
+---
+
+### 02. HealthBridge | AI-Powered ECG Analysis Platform
 
 <a href="https://ecg-iit-ju-shaon.xyz" target="_blank">
   <img src="https://img.shields.io/badge/Live%20Platform-Visit%20Website-2E8B57?style=flat&logo=google-chrome&logoColor=white"/>
@@ -89,7 +158,9 @@ Most of my recent development work is focused on applying AI and Deep Learning t
   <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=flat&logo=github&logoColor=white"/>
 </a>
 
+<p align="justify">
 An end-to-end healthcare platform that combines IoT-based ECG signal acquisition, digital signal processing and deep learning for cardiac analysis.
+</p>
 
 **Core Implementation**
 
@@ -116,70 +187,39 @@ An end-to-end healthcare platform that combines IoT-based ECG signal acquisition
 
 ---
 
-### 02. Farmer's Friend (কৃষক বন্ধু) | Paddy Disease Detection
-
-<a href="https://github.com/Md-Shaon-Khan/Farmer-s-Friend" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=flat&logo=github&logoColor=white"/>
-</a>
-
-An agricultural AI project focused on identifying paddy leaf diseases through computer vision and deep learning. The system is designed to analyze leaf images, identify disease-related patterns and provide useful information to farmers.
-
-**Core Implementation**
-
-- Worked with a large collection of agricultural image datasets, including approximately 49,000 images in the earlier training pipeline.
-- Developed a gatekeeper-based image classification pipeline to distinguish paddy leaf images from unrelated inputs.
-- Experimented with CNN architectures including MobileNetV3, ConvNeXt, EfficientNet and ResNet.
-- Implemented a multi-model classification approach for paddy leaf condition detection.
-- Integrated Grad-CAM for visualizing important regions responsible for model predictions.
-- Explored image processing, feature extraction and visual similarity search using deep feature embeddings.
-- Developed a FastAPI backend for model inference and image processing.
-- Worked on a feedback-driven approach for improving the system through collected predictions and user feedback.
-
-**Tech Stack**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Computer%20Vision-444444?style=flat"/>
-  <img src="https://img.shields.io/badge/Image%20Processing-555555?style=flat"/>
-</p>
-
----
-
 ### 03. Other Projects
 
-| Project | Description | Technologies |
-|:---|:---|:---|
-| [UniFix](https://github.com/Md-Shaon-Khan/UniFix) | University complaint management system with role-based access and real-time status tracking. | Java, Node.js, MySQL, Socket.io |
-| [IIT Academic Website](https://github.com/Md-Shaon-Khan/IIT-Academic-Website-with-Backend) | Academic portal for managing student projects, supervisors and batch-wise resources. | FastAPI, MySQL, HTML, CSS, JavaScript |
-| [LockGuard](https://github.com/Md-Shaon-Khan/LockGuard-Dual-Factor-Smart-Door-Security-with-Alerts) | Dual-factor smart door security system with alert functionality. | C++, Digital Logic |
-| [Student Attendance System](https://github.com/Md-Shaon-Khan/Student_Attendance_System) | Database-backed student attendance and examination eligibility management system. | Java, MySQL |
+| Project                                                                                             | Description                                                                                  | Technologies                          |
+| :-------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------- | :------------------------------------ |
+| [IIT Academic Website](https://github.com/Md-Shaon-Khan/IIT-Academic-Website-with-Backend)          | Academic portal for managing student projects, supervisors and batch-wise resources.         | FastAPI, MySQL, HTML, CSS, JavaScript |
+| [UniFix](https://github.com/Md-Shaon-Khan/UniFix)                                                   | University complaint management system with role-based access and real-time status tracking. | Java, Node.js, MySQL, Socket.io       |
+| [LockGuard](https://github.com/Md-Shaon-Khan/LockGuard-Dual-Factor-Smart-Door-Security-with-Alerts) | Dual-factor smart door security system with alert functionality.                             | C++, Digital Logic                    |
+| [Student Attendance System](https://github.com/Md-Shaon-Khan/Student_Attendance_System)             | Database-backed student attendance and examination eligibility management system.            | Java, MySQL                           |
 
 ---
 
 ## Areas of Work
 
+<p align="justify">
 These are the areas I have been exploring through projects, experiments, coursework and research.
+</p>
 
-| Area | Focus |
-|:---|:---|
+| Area                                           | Focus                                                                                   |
+| :--------------------------------------------- | :-------------------------------------------------------------------------------------- |
 | **Artificial Intelligence & Machine Learning** | Classification, regression, ensemble learning, model evaluation and feature engineering |
-| **Deep Learning** | ANN, CNN, RNN, LSTM, GRU, Transformers and modern architectures |
-| **Natural Language Processing (NLP)** | Text processing, language models, embeddings and retrieval-based systems |
-| **Computer Vision** | Image classification, feature extraction, visual recognition and model interpretation |
-| **Image Processing** | Image enhancement, filtering, segmentation and preprocessing |
-| **Healthcare AI** | ECG analysis, biomedical data and medical prediction systems |
-| **Agricultural AI** | Paddy leaf disease detection, agricultural datasets and crop-related computer vision |
-| **Biomedical Signal Processing** | ECG acquisition, filtering, normalization and time-series analysis |
-| **IoT & Embedded Systems** | Arduino, ESP8266, sensors and real-time data acquisition |
-| **Full-Stack Development** | FastAPI, Django, Node.js, React and database integration |
-| **Research & Experimentation** | Research paper analysis, model implementation, experimentation and evaluation |
-| **Competitive Programming** | Data Structures, Algorithms and problem-solving |
+| **Deep Learning**                              | ANN, CNN, RNN, LSTM, GRU, Transformers and modern architectures                         |
+| **Natural Language Processing (NLP)**          | Text processing, language models, embeddings and retrieval-based systems                |
+| **Computer Vision**                            | Image classification, feature extraction, visual recognition and model interpretation   |
+| **Image Processing**                           | Image enhancement, filtering, segmentation and preprocessing                            |
+| **Healthcare AI**                              | ECG analysis, biomedical data and medical prediction systems                            |
+| **Agricultural AI**                            | Paddy leaf disease detection, agricultural datasets and crop-related computer vision    |
+| **Biomedical Signal Processing**               | ECG acquisition, filtering, normalization and time-series analysis                      |
+| **IoT & Embedded Systems**                     | Arduino, ESP8266, sensors and real-time data acquisition                                |
+| **Full-Stack Development**                     | FastAPI, Django, Node.js, React and database integration                                |
+| **Research & Experimentation**                 | Research paper analysis, model implementation, experimentation and evaluation           |
+| **Competitive Programming**                    | Data Structures, Algorithms and problem-solving                                         |
 
 ---
-
 
 ## Technical Skills
 
@@ -251,24 +291,26 @@ These are the areas I have been exploring through projects, experiments, coursew
 
 ## Learning & Practice Repositories
 
+<p align="justify">
 I use these repositories to keep track of my learning, experiments, implementations and coursework.
+</p>
 
-| Repository | Focus |
-|:---|:---|
-| [Phitron-AL-ML-Learning](https://github.com/Md-Shaon-Khan/Phitron-AL-ML-Learning) | AI/ML learning, Python, NumPy, Pandas and core ML algorithms |
-| [Machine-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning) | Foundational machine learning concepts and implementations |
-| [Machine-Learning-Deep-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning-Deep-Learning) | Machine learning and deep learning practice |
-| [Deep-Learning-Projects](https://github.com/Md-Shaon-Khan/Deep-Learning-Projects) | Deep learning experiments and projects |
-| [Data-Structures-Algorithm-and-Analysis](https://github.com/Md-Shaon-Khan/Data-Structures-Algorithm-and-Analysis) | Data structures and algorithms |
-| [CodeForces_Problem](https://github.com/Md-Shaon-Khan/CodeForces_Problem) | Codeforces problem solutions |
-| [LeetCode](https://github.com/Md-Shaon-Khan/LeetCode) | LeetCode problem solutions |
-| [NumPy-Library](https://github.com/Md-Shaon-Khan/NumPy-Library) | NumPy implementations and practice |
-| [Pandas-Library](https://github.com/Md-Shaon-Khan/Pandas-Library) | Data manipulation and analysis |
-| [Matplotlib-Library](https://github.com/Md-Shaon-Khan/Matplotlib-Library) | Data visualization |
-| [SciPy-Library](https://github.com/Md-Shaon-Khan/SciPy-Library) | Scientific computing |
-| [Database-Management-System-MySQL](https://github.com/Md-Shaon-Khan/Database-Management-System-MySQL-) | Database management and SQL |
-| [Numerical-Analysis](https://github.com/Md-Shaon-Khan/Numerical-Analysis) | Numerical methods |
-| [Statistics](https://github.com/Md-Shaon-Khan/Statistics) | Statistical concepts and applications |
+| Repository                                                                                                        | Focus                                                        |
+| :---------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------- |
+| [Phitron-AL-ML-Learning](https://github.com/Md-Shaon-Khan/Phitron-AL-ML-Learning)                                 | AI/ML learning, Python, NumPy, Pandas and core ML algorithms |
+| [Machine-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning)                                             | Foundational machine learning concepts and implementations   |
+| [Machine-Learning-Deep-Learning](https://github.com/Md-Shaon-Khan/Machine-Learning-Deep-Learning)                 | Machine learning and deep learning practice                  |
+| [Deep-Learning-Projects](https://github.com/Md-Shaon-Khan/Deep-Learning-Projects)                                 | Deep learning experiments and projects                       |
+| [Data-Structures-Algorithm-and-Analysis](https://github.com/Md-Shaon-Khan/Data-Structures-Algorithm-and-Analysis) | Data structures and algorithms                               |
+| [CodeForces_Problem](https://github.com/Md-Shaon-Khan/CodeForces_Problem)                                         | Codeforces problem solutions                                 |
+| [LeetCode](https://github.com/Md-Shaon-Khan/LeetCode)                                                             | LeetCode problem solutions                                   |
+| [NumPy-Library](https://github.com/Md-Shaon-Khan/NumPy-Library)                                                   | NumPy implementations and practice                           |
+| [Pandas-Library](https://github.com/Md-Shaon-Khan/Pandas-Library)                                                 | Data manipulation and analysis                               |
+| [Matplotlib-Library](https://github.com/Md-Shaon-Khan/Matplotlib-Library)                                         | Data visualization                                           |
+| [SciPy-Library](https://github.com/Md-Shaon-Khan/SciPy-Library)                                                   | Scientific computing                                         |
+| [Database-Management-System-MySQL](https://github.com/Md-Shaon-Khan/Database-Management-System-MySQL-)            | Database management and SQL                                  |
+| [Numerical-Analysis](https://github.com/Md-Shaon-Khan/Numerical-Analysis)                                         | Numerical methods                                            |
+| [Statistics](https://github.com/Md-Shaon-Khan/Statistics)                                                         | Statistical concepts and applications                        |
 
 ---
 
@@ -300,9 +342,9 @@ I use these repositories to keep track of my learning, experiments, implementati
   </a>
   &nbsp;&nbsp;
   <a href="https://www.youtube.com/@ShaonKhan-hc9pp" target="_blank">
-  <img src="https://img.icons8.com/fluency/48/youtube-play.png" width="35" alt="YouTube"/>
-</a>
-&nbsp;&nbsp;
+    <img src="https://img.icons8.com/fluency/48/youtube-play.png" width="35" alt="YouTube"/>
+  </a>
+  &nbsp;&nbsp;
 </p>
 
 <p align="center">
